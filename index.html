@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveLimerick - Pass Your Driving Test</title>
+    <style>
+        :root {
+            --primary: #10b981;
+            --primary-hover: #059669;
+            --dark-btn: #0f172a;
+            --bg-hero: #f1f5f9;
+            --bg-card: #f8fafc;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: var(--text-main);
+            padding-bottom: 70px; /* Space for fixed mobile bar */
+        }
+
+        .container {
+            padding: 16px;
+            max-width: 600px; /* Mobile-first container focus */
+            margin: 0 auto;
+        }
+
+        /* Top Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0 16px 0;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 800;
+        }
+
+        .logo span {
+            color: var(--primary);
+        }
+
+        /* Mobile Hero Section */
+        .hero {
+            background-color: var(--bg-hero);
+            border-radius: 12px;
+            padding: 20px 16px;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #d1fae5;
+            color: #065f46;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 1.65rem;
+            line-height: 1.2;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .hero-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        /* Full-Width Mobile Action Buttons */
+        .cta-group {
+            display: flex;
+            flex-direction: column; /* Stacks vertically on mobile */
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            width: 100%; /* Full width for easy tap target */
+            padding: 14px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            text-align: center;
+            display: block;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+
+        .btn-dark {
+            background-color: var(--dark-btn);
+            color: #ffffff;
+        }
+
+        /* Mobile Trust Signals */
+        .trust-signals {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding-top: 12px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        /* Feature Cards */
+        .features-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            border-left: 4px solid var(--primary);
+            border-radius: 0 8px 8px 0;
+            padding: 16px;
+        }
+
+        .card h3 {
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Fixed Mobile Call Bar for High Conversions */
+        .sticky-bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #ffffff;
+            padding: 10px 16px;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        .sticky-btn {
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo">Drive<span>Limerick</span></div>
+        </header>
+
+        <section class="hero">
+            <span class="badge">RSA Approved ADI Instructor</span>
+            <h1>Pass Your Driving Test in Limerick First Time</h1>
+            <p class="hero-text">
+                Patient, friendly, and highly experienced instruction covering Limerick City test routes.
+            </p>
+
+            <div class="cta-group">
+                <a href="#packages" class="btn btn-primary">View EDT Packages</a>
+                <a href="#booking" class="btn btn-dark">Book Pre-Test Lesson</a>
+            </div>
+
+            <div class="trust-signals">
+                <div>★ 5.0 Google Rating</div>
+                <div>✓ Dual Controlled Car</div>
+                <div>✓ High Pass Rate</div>
+            </div>
+        </section>
+
+        <section class="features-grid">
+            <div class="card">
+                <h3>Complete 12 EDT Pack</h3>
+                <p>Full essential driver training. Uploaded directly to the RSA portal after every session.</p>
+            </div>
+            <div class="card">
+                <h3>Pre-Test Experts</h3>
+                <p>Mock tests on actual Woodview and Castlemungret routes.</p>
+            </div>
+            <div class="card">
+                <h3>Flexible Pick-ups</h3>
+                <p>Door-to-door service across Limerick City and university campuses.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Sticky Contact Bar for Mobile Conversions -->
+    <div class="sticky-bottom-bar">
+        <a href="tel:+123456789" class="sticky-btn">
+            📞 Call / WhatsApp Now
+        </a>
+    </div>
+
+</body>
+</html>
